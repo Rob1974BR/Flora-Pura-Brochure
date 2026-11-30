@@ -301,6 +301,18 @@ const roses: Rose[] = [
     "length": "40-60",
     "dominantLength": "60",
     "headsize": "5CM"
+  },
+  {
+    "number": 26,
+    "variety": "Scroppino",
+    "photo": "/roses/scroppino.webp",
+    "packing": [{"length":"40","quantity":"340"},{"length":"50","quantity":"300"},{"length":"60","quantity":"220"},{"length":"70","quantity":"160"}],
+    "colour": "Orange & Peach",
+    "thorns": "Medium",
+    "profile": "Long",
+    "length": "40-60",
+    "dominantLength": "60",
+    "headsize": "5CM"
   }
 ]
 
