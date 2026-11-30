@@ -305,7 +305,7 @@ const roses: Rose[] = [
   {
     "number": 26,
     "variety": "Scroppino",
-    "photo": "/roses/scroppino.webp",
+    "photo": "/roses/scroppino.png",
     "packing": [{"length":"40","quantity":"340"},{"length":"50","quantity":"300"},{"length":"60","quantity":"220"},{"length":"70","quantity":"160"}],
     "colour": "Orange & Peach",
     "thorns": "Medium",
